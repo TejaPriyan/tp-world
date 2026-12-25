@@ -1,0 +1,6 @@
+{
+  "name": "TP World",
+  "description": "Vintage parlor game collection featuring real-time arcade racing (Cobblestone Grand Prix), shooting gallery, tap duels, word puzzles, and an AI Art Atelier for generating custom wooden game box covers, player avatars, and wax seals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
